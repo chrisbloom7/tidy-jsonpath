@@ -5,6 +5,8 @@ To try to better understand @goessner's JSONPath spec implementation I have been
 
 Full credit for this code goes to Stefan Goessner for this library and it's functionality. If you decided to fork this repository please leave this attribution in place.
 
+The original scripts are Copyright (c) 2007 Stefan Goessner and were released under the MIT license (the header in `php/jsonpath.php` reads "Licensed under the MIT (MIT-LICENSE.txt) licence", the same notice as in the [archived Google Code source](https://code.google.com/archive/p/jsonpath/)). This repository is released under the same [MIT license](LICENSE), which carries both Goessner's copyright notice and mine for the tidying changes. The original header in `php/jsonpath.php` has been left in place.
+
 Note that while Goessner's work was the first implementation of a lexical JSONPath parser it's not the only one available, and each one introduces slight differences as there is no officially adopted spec. Other implementations include:
 
 - https://github.com/FlowCommunications/JSONPath
